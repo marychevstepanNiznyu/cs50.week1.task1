@@ -1,5 +1,5 @@
 #include <stdio.h>
-#include <cs50.h>  //ошибка потому что не скачано библеотека
+#include <cs50.h>  
 
 int main(){
     int minutsInShower;
